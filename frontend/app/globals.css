@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #f5f0e8;
+  --card: #ffffff;
+  --teal: #1a7a6e;
+  --teal-dark: #145f55;
+  --teal-light: #e8f4f2;
+  --coral: #c0614a;
+  --coral-light: #d4735e;
+  --gold: #c8a84b;
+  --text: #2c2c2c;
+  --text-muted: #6b6b6b;
+  --border: #e0d8cc;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+@layer components {
+  .card {
+    @apply bg-white rounded-lg border p-5;
+    border-color: var(--border);
+    box-shadow: 0 1px 4px rgba(0,0,0,0.06);
+  }
+  .card-teal {
+    background: var(--teal);
+    @apply rounded-lg p-5 text-white;
+  }
+  .btn-primary {
+    background: var(--teal);
+    @apply text-white px-4 py-2 rounded text-sm font-medium transition-colors;
+  }
+  .btn-primary:hover {
+    background: var(--teal-dark);
+  }
+  .btn-secondary {
+    @apply bg-white border text-sm font-medium px-4 py-2 rounded transition-colors;
+    border-color: var(--border);
+    color: var(--text-muted);
+  }
+  .btn-secondary:hover {
+    background: var(--teal-light);
+    color: var(--teal);
+  }
+  .input {
+    @apply border rounded px-3 py-2 text-sm focus:outline-none bg-white;
+    border-color: var(--border);
+    color: var(--text);
+  }
+  .input:focus {
+    border-color: var(--teal);
+    box-shadow: 0 0 0 2px rgba(26,122,110,0.15);
+  }
+  .badge {
+    @apply inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium;
+  }
+  .section-title {
+    @apply text-lg font-bold mb-4;
+    color: var(--text);
+    letter-spacing: -0.01em;
+  }
+  .th {
+    @apply text-left px-4 py-3 text-xs font-semibold uppercase tracking-wide;
+    color: var(--text-muted);
+    background: #f9f6f0;
+  }
+  .td {
+    @apply px-4 py-3 text-sm border-b;
+    border-color: #f0ebe0;
+  }
+}

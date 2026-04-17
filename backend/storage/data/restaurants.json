@@ -1,0 +1,42 @@
+[
+  {
+    "id": "101",
+    "name": "Tandoori Treats",
+    "location": "Bangalore",
+    "cuisine": "North Indian",
+    "rating": 4.6,
+    "phone": "+91-555-0101",
+    "email": "contact@tandooritreats.com",
+    "status": "active"
+  },
+  {
+    "id": "102",
+    "name": "Sushi Bay",
+    "location": "Mumbai",
+    "cuisine": "Japanese",
+    "rating": 4.8,
+    "phone": "+91-555-0102",
+    "email": "hello@sushibay.com",
+    "status": "active"
+  },
+  {
+    "id": "103",
+    "name": "Pasta Palace",
+    "location": "Delhi",
+    "cuisine": "Italian",
+    "rating": 4.5,
+    "phone": "+91-555-0103",
+    "email": "info@pastapalace.com",
+    "status": "active"
+  },
+  {
+    "id": "104",
+    "name": "Burger Hub",
+    "location": "Hyderabad",
+    "cuisine": "American",
+    "rating": 4.3,
+    "phone": "+91-555-0104",
+    "email": "orders@burgerhub.com",
+    "status": "active"
+  }
+]

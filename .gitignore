@@ -1,0 +1,19 @@
+# Dependencies
+frontend/node_modules/
+backend/vendor/
+
+# Next.js
+frontend/.next/
+frontend/out/
+
+# Environment files
+frontend/.env.local
+backend/.env
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
